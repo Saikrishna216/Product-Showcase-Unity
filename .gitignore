@@ -1,0 +1,47 @@
+# Unity generated folders
+[Ll]ibrary/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+MemoryCaptures/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+
+# User-specific files
+*.user
+*.userprefs
+
+# Mono/Unity generated solution/project files (can be regenerated)
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userosscache
+*.sln.docstates
+
+# Package manager
+Packages/packages-lock.json.lock  # (if you want to ignore lock; otherwise keep it)
+# (Keep Packages/manifest.json; don't ignore the whole Packages/ folder)
+
+# Build artifacts
+*.apk
+*.aab
+*.xcodeproj/
+*.xcworkspace/
+*.app/
+*.ipa
+
+# Large files (use Git LFS if you need to store large binary assets)
+# e.g. *.psd, *.fbx, *.png (only if you want to exclude)
+# Use Git LFS for large binary assets: https://git-lfs.github.com/
